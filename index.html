@@ -9,10 +9,10 @@
 <body>
 <main>
 <h1>Tracky Calories</h1>
-<p class="lead">Know how much is left to eat today, based on what your body actually burns. Log food by turning a dial, saying it, or snapping a photo. For iPhone and Apple Watch, built on Apple Health.</p>
+<p class="lead">Know how much is left to eat today, based on what your body actually burns. Log food by turning a dial, saying it, or snapping a photo, with Apple Intelligence working out the calories on your iPhone. For iPhone and Apple Watch, built on Apple Health.</p>
 
 <h2>Get help</h2>
-<p>Found a bug or have a question? <a href="https://github.com/neel-j/tracky-app/issues">Open an issue on GitHub</a> and include your iPhone model and iOS version.</p>
+<p>Found a bug or have a question? In Tracky, open Settings › Send feedback, or <a href="https://github.com/neel-j/tracky-app/issues">open an issue on GitHub</a>. Include your iPhone model and iOS version.</p>
 
 <h2>Common questions</h2>
 
@@ -22,16 +22,20 @@
 <h3>Why does it say "Learning your pattern"?</h3>
 <p>Tracky learns your usual activity for each day of the week from the last 4 weeks. Until it has 2 weeks of history, your Move goal stands in for activity, so the prediction is a rough guess.</p>
 
-<h3>How do I turn on voice and photo logging?</h3>
+<h3>How does voice and photo logging work?</h3>
+<p>Tap + and then the microphone or camera. By default, Apple Intelligence estimates the calories right on your iPhone: free, and nothing leaves your phone. It needs an iPhone that supports Apple Intelligence, with it turned on in Settings › Apple Intelligence &amp; Siri.</p>
+<p>On Apple Watch, your Watch sends what you said to your iPhone to work out, so keep your iPhone nearby.</p>
+
+<h3>Can I use Gemini or Claude instead?</h3>
 <ol>
-  <li>Get a free key at <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a>.</li>
-  <li>Copy it, then in Tracky open Settings › Gemini API key and paste it.</li>
+  <li>Get your own API key: Gemini from <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a>, or Claude from <a href="https://console.anthropic.com/">console.anthropic.com</a>.</li>
+  <li>In Tracky, open Settings › Model, pick Gemini or Claude, and paste the key.</li>
   <li>Tracky checks the key. When it says "Key checked and working", you're set. It's copied to your Apple Watch too.</li>
 </ol>
-<p>The dial works without a key.</p>
+<p>With Gemini or Claude, what you log is sent to Google or Anthropic, only when you log. See the <a href="privacy.html">privacy policy</a>.</p>
 
 <h3>The key says "Not working"</h3>
-<p>Check the key was pasted in full, and that the Google Cloud project behind it has the Gemini API enabled. "Key works, but the project has no credit" means the project needs billing or free-tier quota in Google AI Studio.</p>
+<p>Check the key was pasted in full. For Gemini, the Google Cloud project behind it needs the Gemini API enabled. "Key works, but the account has no credit" means the Google or Anthropic account needs billing or credit.</p>
 
 <h3>How do I change my daily target?</h3>
 <p>Settings › Daily deficit. Your target is today's predicted burn minus the deficit you pick: Maintain, Gentle, Steady or Faster (up to 750 kcal a day).</p>
@@ -40,7 +44,7 @@
 <p>Swipe left on it in Today, or on any day in History.</p>
 
 <h3>Where is my data?</h3>
-<p>In Apple Health on your devices. There's no account and no Tracky server. See the <a href="privacy.html">privacy policy</a> for what's sent to Gemini when you log by voice or photo.</p>
+<p>In Apple Health on your devices. There's no account and no Tracky server. By default, voice and photo estimates stay on your iPhone too. See the <a href="privacy.html">privacy policy</a> for what's sent if you choose Gemini or Claude.</p>
 
 <p class="muted"><a href="privacy.html">Privacy Policy</a></p>
 </main>
