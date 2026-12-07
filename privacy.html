@@ -10,9 +10,9 @@
 <main>
 <p><a href="./">Tracky Calories</a></p>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated 4 December 2026</p>
+<p class="muted">Last updated 7 December 2026</p>
 
-<p>Tracky Calories ("Tracky") is a calorie tracker for iPhone and Apple Watch made by Neel Joshi. This page explains what the app does with your data. The short version: your health data stays in Apple Health on your devices. By default, voice and photo estimates run on your iPhone and you don't need an account. If you choose Gemini or Claude, you sign in with Apple or Google, and what you log goes through Tracky's server to Google or Anthropic to work out the calories. Tracky's server doesn't keep it.</p>
+<p>Tracky Calories ("Tracky") is a calorie tracker for iPhone and Apple Watch made by Neel Joshi. This page explains what the app does with your data. The short version: your health data stays in Apple Health on your devices. By default, voice and photo estimates run on your iPhone and you don't need an account. If you sign in with Apple or Google, Tracky uses Gemini instead: it asks you first, and then what you log goes through Tracky's server to Google to work out the calories. Tracky's server doesn't keep it.</p>
 
 <h2>Apple Health</h2>
 <p>With your permission, Tracky reads these from Apple Health:</p>
@@ -25,36 +25,35 @@
   <li>Date of birth, sex and height (on iPhone only)</li>
 </ul>
 <p>It uses them on your device to predict how much you'll burn today and work out how much is left to eat. Date of birth, sex and height are only used when Health has no resting energy (no Apple Watch): with your weight, they give an estimate of your resting energy. They don't leave your device. Tracky writes the calories you log to Apple Health as Dietary Energy, with a note of how each entry was logged (dial, voice or photo) and, for voice and photo, the item names and the estimate.</p>
-<p>Health data is never used for advertising, never sold, and never saved on Tracky's server. One piece of it leaves your device: when you log a workout with Gemini or Claude, your latest weight from Apple Health goes with it, because the calories a workout burns depend on your weight. The workout screen shows this before you log. You can change or remove Tracky's access at any time in the Health app under Profile › Apps › Tracky.</p>
+<p>Health data is never used for advertising, never sold, never saved on Tracky's server and never sent to Google. When you log a workout, your latest weight from Apple Health is used on your device to scale the estimate to you, because the calories a workout burns depend on your weight. It isn't sent anywhere. You can change or remove Tracky's access at any time in the Health app under Profile › Apps › Tracky.</p>
 
 <h2>Voice and photo logging</h2>
-<p>When you log by voice or photo, an AI model estimates the calories. You pick the model in Settings › Model. Nothing is sent anywhere until you log, and only what's listed here is used.</p>
+<p>When you log by voice or photo, an AI model estimates the calories: Apple Intelligence if you haven't signed in, Gemini if you have. Settings › Model shows which. Nothing is sent anywhere until you log, and only what's listed here is used.</p>
 <p>Each food estimate uses:</p>
 <ul>
   <li><strong>Voice:</strong> the text of what you said. On iPhone, speech is turned into text on the phone and the audio isn't sent anywhere.</li>
   <li><strong>Photo:</strong> the photo you take or choose, shrunk to 1,024 pixels.</li>
   <li>The meal type (for example, lunch), the time, and any food notes you've written in Settings.</li>
 </ul>
-<p>A workout estimate uses what you said, the time and your latest weight from Apple Health.</p>
+<p>A workout estimate uses what you said and the time. The model works it out for someone of 75 kg, and Tracky then scales it to your latest weight from Apple Health on your device, so your weight isn't sent to the model.</p>
 
-<h3>Apple Intelligence (the default)</h3>
+<h3>Apple Intelligence (signed out)</h3>
 <p>Estimates run on Apple's on-device model on your iPhone. What you say or snap doesn't leave your phone. On Apple Watch, your recording is sent to your paired iPhone, turned into text there (on the device where your iPhone supports it, otherwise by <a href="https://www.apple.com/legal/privacy/">Apple's speech recognition</a>) and estimated on your iPhone.</p>
 
-<h3>Gemini and Claude (optional, with an account)</h3>
-<p>To use Gemini or Claude, sign in with Apple or Google (see <a href="#account">Your account</a>). When you log, Tracky sends the items above to Tracky's server, which runs on Amazon Web Services in Ireland. The server checks you're signed in, counts the estimate towards your daily allowance, sends the items to Google or Anthropic using Tracky's own API key, and passes the estimate back. It doesn't save what you said, your photo, your recording or your weight. Google and Anthropic aren't sent your name, your email or any id for your account.</p>
-<p><strong>Gemini:</strong> on Apple Watch, the audio recording of what you said (up to a minute) is sent through Tracky's server to Gemini, which writes it out and estimates the calories. Tracky uses a paid Gemini API key and asks Google not to store requests (<code>store: false</code>). Under Google's terms for paid use, Google doesn't use them to improve its products, but keeps them for a limited time to check for misuse. See the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
-<p><strong>Claude:</strong> Claude doesn't take audio, so on Apple Watch your recording goes to your iPhone and is turned into text there first. Anthropic doesn't use requests made with an API key to train its models, and keeps them for a limited time (up to 30 days under its standard terms). See <a href="https://www.anthropic.com/legal/privacy">Anthropic's Privacy Policy</a> and <a href="https://www.anthropic.com/legal/commercial-terms">Commercial Terms</a>.</p>
+<h3>Gemini (optional, with an account)</h3>
+<p>To use Gemini, Google's AI model, sign in with Apple or Google (see <a href="#account">Your account</a>). Before you sign in, Tracky shows what will be sent to Google and asks you to allow it. To take that back, sign out (Settings, your account at the top, Sign Out): Tracky goes back to Apple Intelligence and nothing more is sent.</p>
+<p>When you log, Tracky sends the items above to Tracky's server, which runs on Amazon Web Services in Ireland. The server checks you're signed in, counts the estimate towards your daily allowance, sends the items to Google using Tracky's own API key, and passes the estimate back. It doesn't save what you said, your photo or your recording. Google isn't sent your name, your email, any id for your account, or anything from Apple Health.</p>
+<p>On Apple Watch, the audio recording of what you said (up to a minute) is sent through Tracky's server to Gemini, which writes it out and estimates the calories. Tracky uses a paid Gemini API key and asks Google not to store requests (<code>store: false</code>). Under Google's terms for paid use, Google doesn't use them to improve its products, but keeps them for a limited time to check for misuse. See the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 
 <h2 id="account">Your account</h2>
-<p>You only need an account for Gemini and Claude. Accounts are invite-only for now: Tracky's server keeps a list of the email addresses (or, for an Apple account that hides its email, the Apple account id) that may sign in.</p>
+<p>You only need an account for Gemini. Accounts are invite-only for now: Tracky's server keeps a list of the email addresses (or, for an Apple account that hides its email, the Apple account id) that may sign in.</p>
 <p>When you sign in, Tracky's server saves:</p>
 <ul>
   <li>The id Apple or Google gives your account, and the name and email address they share.</li>
-  <li>The model you picked, so a new iPhone picks it up.</li>
   <li>With Sign in with Apple, a token from Apple, encrypted. It's only used to tell Apple to cut the link to Tracky when you delete your account.</li>
   <li>When the account was created and last updated.</li>
 </ul>
-<p>It also counts how many Gemini and Claude estimates you make each day, to keep to the daily allowance. Each count is saved against a code, not your email, and deleted after two days.</p>
+<p>It also counts how many Gemini estimates you make each day, to keep to the daily allowance. Each count is saved against a code, not your email, and deleted after two days.</p>
 <p>The server's logs are kept for 7 days. They record errors and, when a sign-in is refused, the id Apple or Google gave that account, so it can be added to the list. They never contain what you log.</p>
 <p>Your sign-in token is kept in the iOS Keychain and copied to your paired Apple Watch, so it can log with Gemini too.</p>
 
@@ -63,7 +62,7 @@
   <li>Small thumbnails of the photos you log, so you can see them in your history. They're kept in the app's own storage on your phone and deleted if you delete the app.</li>
   <li>Your settings: daily deficit, food notes and preferences.</li>
   <li>A summary of today's numbers, shared with Tracky's widgets and Apple Watch app.</li>
-  <li>If you've signed in: your name, email and the model you picked, for the Account screen.</li>
+  <li>If you've signed in: your name and email, for the Account screen.</li>
 </ul>
 
 <h2>What we don't do</h2>
