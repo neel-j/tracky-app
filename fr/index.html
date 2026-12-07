@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tracky Calories – Assistance</title>
+<link rel="stylesheet" href="../style.css">
+<!-- langs:head -->
+<link rel="alternate" hreflang="en" href="https://neel-j.github.io/tracky-app/">
+<link rel="alternate" hreflang="de" href="https://neel-j.github.io/tracky-app/de/">
+<link rel="alternate" hreflang="fr" href="https://neel-j.github.io/tracky-app/fr/">
+<link rel="alternate" hreflang="es" href="https://neel-j.github.io/tracky-app/es/">
+<link rel="alternate" hreflang="it" href="https://neel-j.github.io/tracky-app/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://neel-j.github.io/tracky-app/pt-br/">
+<link rel="alternate" hreflang="nl" href="https://neel-j.github.io/tracky-app/nl/">
+<link rel="alternate" hreflang="ja" href="https://neel-j.github.io/tracky-app/ja/">
+<link rel="alternate" hreflang="x-default" href="https://neel-j.github.io/tracky-app/">
+<!-- /langs:head -->
+</head>
+<body>
+<main>
+<!-- langs:nav -->
+<nav class="langs" aria-label="Langue">
+<a href="../index.html" hreflang="en" lang="en">English</a>
+<a href="../de/index.html" hreflang="de" lang="de">Deutsch</a>
+<span aria-current="page" lang="fr">Français</span>
+<a href="../es/index.html" hreflang="es" lang="es">Español</a>
+<a href="../it/index.html" hreflang="it" lang="it">Italiano</a>
+<a href="../pt-br/index.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+<a href="../nl/index.html" hreflang="nl" lang="nl">Nederlands</a>
+<a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a>
+</nav>
+<!-- /langs:nav -->
+<h1>Tracky Calories</h1>
+<p class="lead">Sachez combien il vous reste à manger aujourd'hui, d'après ce que votre corps dépense vraiment. Notez vos repas en tournant une molette, en les disant ou en les prenant en photo : Apple Intelligence calcule les calories sur votre iPhone. Pour iPhone et Apple Watch, avec l'app Santé.</p>
+
+<h2>Obtenir de l'aide</h2>
+<p>Vous avez trouvé un bug ou vous avez une question ? Dans Tracky, ouvrez Réglages › Envoyer un commentaire, ou <a href="https://github.com/neel-j/tracky-app/issues">ouvrez un ticket sur GitHub</a>. Indiquez votre modèle d'iPhone et votre version d'iOS.</p>
+
+<h2>Questions fréquentes</h2>
+
+<h3>Pourquoi ma dépense ne s'affiche-t-elle pas ?</h3>
+<p>Tracky prévoit votre dépense à partir de l'énergie au repos et de l'énergie active enregistrées dans Santé. Porter une Apple Watch les remplit. Sans montre, votre iPhone compte l'énergie active, et Tracky calcule l'énergie au repos à partir de votre date de naissance, votre sexe, votre taille et votre poids dans Santé : ajoutez-les s'ils manquent. Si rien ne s'affiche encore, vérifiez que Tracky peut les lire dans l'app Santé, sous Profil › Apps › Tracky.</p>
+
+<h3>Pourquoi est-il écrit « Tracky apprend votre semaine » ?</h3>
+<p>Tracky apprend votre activité habituelle pour chaque jour de la semaine à partir des 4 dernières semaines. Tant qu'il n'a pas 2 semaines d'historique, votre objectif Bouger remplace l'activité : la prévision n'est donc qu'une estimation grossière.</p>
+
+<h3>Comment fonctionne la saisie à la voix et en photo ?</h3>
+<p>Touchez +, puis le micro ou l'appareil photo. Par défaut, Apple Intelligence estime les calories directement sur votre iPhone : c'est gratuit, et rien ne quitte votre téléphone. Il faut un iPhone compatible avec Apple Intelligence, avec la fonction activée dans Réglages › Apple Intelligence et Siri.</p>
+<p>La première fois que vous notez un repas à la voix en français, Tracky vous propose de télécharger une seule fois la reconnaissance vocale en français, qui reste ensuite sur votre iPhone. L'audio n'est toujours envoyé nulle part.</p>
+<p>Sur l'Apple Watch, votre montre envoie ce que vous avez dit à votre iPhone pour le calcul : gardez votre iPhone à proximité. Si votre iPhone a d'abord besoin de la reconnaissance vocale pour votre langue, la montre vous le dit : notez une fois à la voix sur l'iPhone et il propose le téléchargement.</p>
+
+<h3>Puis-je utiliser Gemini à la place ?</h3>
+<p>Oui, si vous avez été invité. Gemini, le modèle d'IA de Google, passe par le serveur de Tracky : vous n'avez aucune clé d'API à ajouter, mais il vous faut un compte, et les comptes sont pour l'instant sur invitation uniquement.</p>
+<ol>
+  <li>Dans Tracky, ouvrez Réglages et touchez Se connecter.</li>
+  <li>Lisez ce qui est envoyé à Google quand vous notez un repas, puis touchez Autoriser et continuer.</li>
+  <li>Connectez-vous avec Apple ou Google. C'est tout : la voix et la photo utilisent maintenant Gemini, et votre Apple Watch aussi.</li>
+</ol>
+<p>Si la connexion indique que votre compte n'est pas sur la liste, demandez à Neel de l'ajouter. Chaque compte a droit à 100 estimations Gemini par jour au maximum. Une fois épuisées, Tracky propose de passer à Apple Intelligence jusqu'au lendemain.</p>
+<p>Avec Gemini, ce que vous dites ou photographiez passe par le serveur de Tracky jusqu'à Google, uniquement quand vous notez un repas. Votre nom, votre e-mail et vos données Santé, non. Pour revenir à Apple Intelligence, déconnectez-vous. Consultez la <a href="privacy.html">politique de confidentialité</a>.</p>
+
+<h3>Comment supprimer mon compte ?</h3>
+<p>Dans Réglages, touchez votre compte en haut, puis Supprimer le compte. Il est supprimé immédiatement du serveur de Tracky. Ce qui se trouve dans Santé y reste.</p>
+
+<h3>Comment changer mon objectif quotidien ?</h3>
+<p>Réglages › Déficit quotidien. Votre objectif est la dépense prévue pour aujourd'hui moins le déficit que vous choisissez : Maintien, Doux, Régulier ou Plus rapide (jusqu'à 750 kcal par jour).</p>
+
+<h3>Puis-je changer les unités ?</h3>
+<p>Oui, dans Réglages › Unités. L'énergie s'affiche en kcal ou en Cal (le même nombre avec une autre étiquette), et le poids en kg, en lb ou en stones et livres. Automatique suit l'app Santé, sauf au Royaume-Uni, où c'est le kg. Les kilojoules ne sont pas encore pris en charge.</p>
+
+<h3>Comment modifier ou supprimer une entrée ?</h3>
+<p>Balayez-la vers la gauche dans Aujourd'hui, ou dans n'importe quel jour de l'Historique.</p>
+
+<h3>Où sont mes données ?</h3>
+<p>Dans Santé, sur vos appareils. Par défaut, les estimations à la voix et en photo restent aussi sur votre iPhone, et vous n'avez pas besoin de compte. Si vous vous connectez pour utiliser Gemini, le serveur de Tracky conserve votre nom et votre e-mail, mais pas ce que vous notez. Les détails sont dans la <a href="privacy.html">politique de confidentialité</a>.</p>
+
+<p class="muted"><a href="privacy.html">Politique de confidentialité</a></p>
+</main>
+</body>
+</html>

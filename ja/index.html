@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tracky Calories – サポート</title>
+<link rel="stylesheet" href="../style.css">
+<!-- langs:head -->
+<link rel="alternate" hreflang="en" href="https://neel-j.github.io/tracky-app/">
+<link rel="alternate" hreflang="de" href="https://neel-j.github.io/tracky-app/de/">
+<link rel="alternate" hreflang="fr" href="https://neel-j.github.io/tracky-app/fr/">
+<link rel="alternate" hreflang="es" href="https://neel-j.github.io/tracky-app/es/">
+<link rel="alternate" hreflang="it" href="https://neel-j.github.io/tracky-app/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://neel-j.github.io/tracky-app/pt-br/">
+<link rel="alternate" hreflang="nl" href="https://neel-j.github.io/tracky-app/nl/">
+<link rel="alternate" hreflang="ja" href="https://neel-j.github.io/tracky-app/ja/">
+<link rel="alternate" hreflang="x-default" href="https://neel-j.github.io/tracky-app/">
+<!-- /langs:head -->
+</head>
+<body>
+<main>
+<!-- langs:nav -->
+<nav class="langs" aria-label="言語">
+<a href="../index.html" hreflang="en" lang="en">English</a>
+<a href="../de/index.html" hreflang="de" lang="de">Deutsch</a>
+<a href="../fr/index.html" hreflang="fr" lang="fr">Français</a>
+<a href="../es/index.html" hreflang="es" lang="es">Español</a>
+<a href="../it/index.html" hreflang="it" lang="it">Italiano</a>
+<a href="../pt-br/index.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+<a href="../nl/index.html" hreflang="nl" lang="nl">Nederlands</a>
+<span aria-current="page" lang="ja">日本語</span>
+</nav>
+<!-- /langs:nav -->
+<h1>Tracky Calories</h1>
+<p class="lead">体が実際に消費するエネルギーをもとに、今日あとどれだけ食べられるかがわかります。食事はダイヤルを回す、話す、写真を撮るのどれかで記録でき、カロリーはApple IntelligenceがiPhone上で計算します。iPhoneとApple Watchに対応し、ヘルスケアと連携します。</p>
+
+<h2>サポート</h2>
+<p>バグを見つけたときや質問があるときは、Trackyで 設定 › フィードバックを送信 を開くか、<a href="https://github.com/neel-j/tracky-app/issues">GitHubでIssueを作成</a>してください。お使いのiPhoneのモデルとiOSのバージョンも書き添えてください。</p>
+
+<h2>よくある質問</h2>
+
+<h3>消費が表示されないのはなぜですか？</h3>
+<p>Trackyは、ヘルスケアの安静時消費エネルギーとアクティブエネルギーから消費を予測します。Apple Watchを着けていれば、これらは自動で記録されます。Watchがない場合は、iPhoneがアクティブエネルギーを計測し、安静時消費エネルギーはヘルスケアの生年月日、性別、身長、体重からTrackyが計算します。足りない項目があれば追加してください。それでも表示されない場合は、ヘルスケアの プロフィール › App › Tracky で、Trackyがこれらを読み取れるようになっているか確認してください。</p>
+
+<h3>「1週間のパターンを学習中」と表示されるのはなぜですか？</h3>
+<p>Trackyは直近4週間の記録から、曜日ごとのふだんの活動量を学習します。2週間分の履歴がたまるまではムーブゴールで活動量を代用するため、予測はおおまかな目安になります。</p>
+
+<h3>音声と写真での記録はどのように動きますか？</h3>
+<p>＋をタップしてから、マイクかカメラをタップします。初期設定では、Apple IntelligenceがiPhone上でカロリーを推定します。無料で、iPhoneの外には何も送られません。Apple Intelligenceに対応したiPhoneで、設定 › Apple IntelligenceとSiri からオンにしておく必要があります。</p>
+<p>日本語ではじめて音声で記録するとき、Trackyは日本語の音声認識を一度だけダウンロードするよう案内します。ダウンロードした音声認識はiPhoneに残り、音声はこれまでどおりどこにも送信されません。</p>
+<p>Apple Watchでは、話した内容をWatchがiPhoneに送って計算するので、iPhoneを近くに置いておいてください。iPhoneで先に音声認識が必要な場合はWatchにそう表示されるので、iPhoneで一度音声で記録すると、ダウンロードが案内されます。</p>
+
+<h3>代わりにGeminiを使えますか？</h3>
+<p>はい、招待を受けている場合は使えます。GoogleのAIモデルであるGeminiはTrackyのサーバーを通して動くので、APIキーを追加する必要はありません。ただしアカウントが必要で、アカウントは今のところ招待制です。</p>
+<ol>
+  <li>Trackyで設定を開き、「サインイン」をタップします。</li>
+  <li>記録したときにGoogleへ送られる内容を確認し、「許可して続ける」をタップします。</li>
+  <li>AppleまたはGoogleでサインインします。これで完了です。音声と写真の推定にはGeminiが使われるようになり、Apple Watchにも反映されます。</li>
+</ol>
+<p>サインイン時に、アカウントがリストにないと表示された場合は、Neelに追加を依頼してください。Geminiの推定は1アカウントにつき1日100回までです。使い切ると、翌日までApple Intelligenceに切り替えるようTrackyが提案します。</p>
+<p>Geminiを使う場合、話した内容や撮った写真は、記録したときにだけTrackyのサーバーを通してGoogleに送られます。名前、メールアドレス、ヘルスケアのデータは送られません。Apple Intelligenceに戻すには、サインアウトしてください。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h3>アカウントを削除するには？</h3>
+<p>設定で一番上のアカウントをタップし、「アカウントを削除」をタップします。Trackyのサーバーからすぐに削除されます。ヘルスケアのデータはそのまま残ります。</p>
+
+<h3>1日の目標を変えるには？</h3>
+<p>設定 › 1日のアンダーカロリー で変更できます。目標は、今日の予測消費から、選んだアンダーカロリーを引いた値です。維持、ゆるやか、着実、速め（1日最大750 kcal）から選べます。</p>
+
+<h3>単位は変えられますか？</h3>
+<p>はい、設定 › 単位 で変えられます。エネルギーはkcalまたはCal（数値は同じで、表記が違うだけです）、体重はkg、lb、またはストーンとポンドで表示できます。「自動」はヘルスケアの設定に従いますが、イギリスではkgになります。キロジュールにはまだ対応していません。</p>
+
+<h3>記録を編集・削除するには？</h3>
+<p>今日の画面、または履歴で任意の日を開き、記録を左にスワイプします。</p>
+
+<h3>データはどこにありますか？</h3>
+<p>お使いのデバイスのヘルスケアにあります。初期設定では、音声と写真の推定もiPhone上で行われ、アカウントも必要ありません。Geminiを使うためにサインインすると、Trackyのサーバーに名前とメールアドレスが保存されますが、記録した内容は保存されません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<p class="muted"><a href="privacy.html">プライバシーポリシー</a></p>
+</main>
+</body>
+</html>

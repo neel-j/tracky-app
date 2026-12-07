@@ -9,3 +9,5 @@ a { color: #34a853; }
 .muted { opacity: .65; font-size: .9rem; }
 code { font-size: .9em; }
 li { margin: 4px 0; }
+.langs { font-size: .85rem; margin: 0 0 28px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.langs span { font-weight: 600; }
